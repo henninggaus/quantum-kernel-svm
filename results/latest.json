@@ -1,0 +1,57 @@
+{
+  "date": "2026-01-03",
+  "depth": 5,
+  "runs": [
+    {
+      "date": "2026-01-03",
+      "depth": 5,
+      "n_qubits": 2,
+      "n_train": 32,
+      "n_test": 8,
+      "accuracy_quantum": 0.625,
+      "accuracy_classic": 1.0,
+      "auc_quantum": 0.6875,
+      "auc_classic": 1.0,
+      "kernel_fidelity": 0.3077594489169312,
+      "n_support_vectors_quantum": 25,
+      "n_support_vectors_classic": 10,
+      "training_seed": 20260103,
+      "entanglement": "Linear"
+    },
+    {
+      "date": "2026-01-03",
+      "depth": 5,
+      "n_qubits": 2,
+      "n_train": 32,
+      "n_test": 8,
+      "accuracy_quantum": 0.75,
+      "accuracy_classic": 1.0,
+      "auc_quantum": 0.5333333333333332,
+      "auc_classic": 1.0,
+      "kernel_fidelity": 0.29409515008760445,
+      "n_support_vectors_quantum": 26,
+      "n_support_vectors_classic": 10,
+      "training_seed": 20261103,
+      "entanglement": "Full"
+    },
+    {
+      "date": "2026-01-03",
+      "depth": 5,
+      "n_qubits": 2,
+      "n_train": 32,
+      "n_test": 8,
+      "accuracy_quantum": 0.75,
+      "accuracy_classic": 1.0,
+      "auc_quantum": 0.6,
+      "auc_classic": 1.0,
+      "kernel_fidelity": 0.2722796253594208,
+      "n_support_vectors_quantum": 27,
+      "n_support_vectors_classic": 16,
+      "training_seed": 20262103,
+      "entanglement": "Circular"
+    }
+  ],
+  "best_quantum_accuracy": 0.75,
+  "best_classic_accuracy": 1.0,
+  "quantum_wins": 0
+}

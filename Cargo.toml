@@ -1,0 +1,65 @@
+[package]
+name = "quantum-kernel-svm"
+version = "0.1.0"
+edition = "2021"
+authors = ["Quantum ML Lab"]
+description = "Daily automated training of Quantum Kernel SVM vs Classical SVM"
+license = "MIT"
+repository = "https://github.com/username/quantum-kernel-svm"
+keywords = ["quantum", "machine-learning", "svm", "kernel", "qml"]
+categories = ["science", "simulation"]
+
+[lib]
+name = "quantum_kernel_svm"
+path = "src/lib.rs"
+
+[[bin]]
+name = "qksvm_train"
+path = "src/bin/qksvm_train.rs"
+
+[[bin]]
+name = "plot_gen"
+path = "src/bin/plot_gen.rs"
+
+[[bin]]
+name = "readme_gen"
+path = "src/bin/readme_gen.rs"
+
+[dependencies]
+# Quantum simulation
+num-complex = "0.4"
+rand = "0.8"
+rand_chacha = "0.3"
+
+# Linear algebra
+nalgebra = "0.32"
+
+# Machine Learning
+linfa = "0.7"
+linfa-svm = "0.7"
+ndarray = "0.15"
+
+# Serialization
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+# Plotting (SVG only, no bitmap/font dependencies)
+plotters = { version = "0.3", default-features = false, features = ["svg_backend", "line_series", "area_series"] }
+plotters-svg = "0.3"
+
+# Date/Time
+chrono = { version = "0.4", features = ["serde"] }
+
+# CLI
+clap = { version = "4.4", features = ["derive"] }
+
+# Error handling
+anyhow = "1.0"
+thiserror = "1.0"
+
+[dev-dependencies]
+approx = "0.5"
+
+[profile.release]
+opt-level = 3
+lto = true
